@@ -1275,6 +1275,12 @@ Agent 的行动空间（Environment）定义了它能感知什么、能执行什
 - ⭐ GitHub Stars: 1.4k+ 
 - 💡 推荐理由：OpenBMB社区开源的GUI-Agent强调轻量模型 + 强化学习微调，便于在端侧设备上运行，适合端上隐私敏感场景与低延迟需求。
 
+**④ TestMu Embody**
+
+- 🔗 仓库地址：https://github.com/LambdaTest/embody  
+- 🌐 官网：https://www.testmuai.com/embody/  
+- 💡 推荐理由：不是 GUI Agent 本身，而是 GUI Agent 的运行环境：通过一个托管 MCP 服务器按分钟租用 Android 模拟器、真实 Android 手机、真实 iPhone、iOS 模拟器、macOS 或 Linux 桌面，提供截图、可访问性树、点击/输入等操作，用完释放并清空。适合在没有本地设备时跑通移动端或桌面端 Agent 实验（闭源托管服务，按分钟计费，有免费套餐）。
+
 #### 4.2 🌐 Computer Use Agent
 
 **① Browser Use**
